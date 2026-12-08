@@ -1,0 +1,8 @@
+{
+  "name": "RepoPilot AI",
+  "description": "AI-powered GitHub repository analyzer using Google Gemini to explain architecture, detect bugs, and suggest beginner-friendly open-source contributions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
